@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Space tourism website</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-[url('./assets/destination/background-destination-mobile.jpg')] bg-cover bg-center bg-no-repeat min-h-screen md:bg-[url('./assets/destination/background-destination-mobile.jpg')] xl:bg-[url('./assets/destination/background-destination-mobile.jpg')] xl:pt-10"
+  >
+    <!-- HEADER SECTION -->
+    <header
+      class="flex p-10 justify-between items-center md:items-start md:p-0"
+    >
+      <div id="LOGO" class="md:m-8 xl:ml-20">
+        <a href="index.html">
+          <img src="assets/shared/logo.svg" alt="img" />
+        </a>
+      </div>
+
+      <div id="BURGER_MENU_ICON" class="md:hidden">
+        <img
+          class="cursor-pointer"
+          src="assets/shared/icon-hamburger.svg"
+          alt="img"
+        />
+      </div>
+
+      <!-- BURGER MENU -->
+
+      <div
+        id="HamBurger_Menu"
+        class="fixed top-0 right-0 h-full w-60 bg-blue-950/50 backdrop-blur-md text-white p-20 pl-5 transform translate-x-full opacity-0 transition-all duration-300 z-10"
+      >
+        <img
+          id="Close_Icon"
+          class="cursor-pointer absolute top-12 left-40"
+          src="assets/shared/icon-close.svg"
+          alt="img"
+        />
+        <ul class="">
+          <li class="py-5 group pr-2 flex flex-row items-center">
+            <a href="index.html"><span>00</span> HOME</a>
+          </li>
+          <li class="py-5">
+            <a href="destination-moon.html"><span>01</span> DESTINATION</a>
+            <div
+              class="absolute w-1 h-5 bg-white border-0 right-0 top-[10.5rem]"
+            ></div>
+          </li>
+          <li class="py-5">
+            <a href="crew-commander.html"><span>02</span> CREW</a>
+          </li>
+          <li class="py-5">
+            <a href="technology-capsule.html"><span>03</span> TECHNOLOGY</a>
+          </li>
+        </ul>
+      </div>
+
+      <hr
+        class="hidden xl:block w-[30%] ml-[13%] absolute h-[1px] bg-gray-300 border-0 mt-14"
+      />
+
+      <nav class="hidden md:block xl:w-[60%]">
+        <ul
+          class="flex flex-row items-center gap-20 text-white bg-gray-800 p-8 xl:bg-gray-800-800/50 xl:gap-24 xl:pl-60"
+        >
+          <li class="relative group pb-2">
+            <a class="flex flex-row gap-2" href="index.html"
+              ><span class="hidden xl:block font-bold">00</span> HOME</a
+            >
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+          <li class="relative group pb-2">
+            <a href="destination-moon.html"
+              ><span class="font-bold">01</span> DESTINATION</a
+            >
+            <hr class="absolute mt-7 w-full h-[3px] bg-white border-0" />
+          </li>
+          <li class="relative group pb-2">
+            <a href="crew-commander.html"
+              ><span class="font-bold">02</span> CREW</a
+            >
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+          <li class="relative group pb-2">
+            <a href="#"><span class="font-bold">03</span> TECHNOLOGY</a>
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- PICK YOUR DESTINATION SECTION -->
+    <section
+      id="main_section"
+      class="xl:flex xl:flex-row xl:justify-center xl:gap-40 xl:-ml-20"
+    >
+      <section
+        id="PICK_YOUR_DESTINATION"
+        class="flex flex-col items-center gap-10 md:mt-10"
+      >
+        <h1
+          class="text-white flex gap-5 justify-center md:-ml-[30rem] xl:ml-60 xl:text-2xl"
+        >
+          <span class="text-gray-600">01 </span> PICK YOUR DESTINATION
+        </h1>
+        <img
+          class="w-40 md:w-60 xl:w-[30rem] xl:ml-[30rem] xl:mt-20"
+          src="assets/destination/image-mars.png"
+          alt="img"
+        />
+      </section>
+
+      <!-- MOON MAIN SECTION -->
+      <section id="MOON" class="text-white mt-10 xl:mt-40">
+        <nav>
+          <ul class="flex justify-center xl:justify-start gap-5 xl:ml-44">
+            <li class="relative group pb-2">
+              <a href="destination-moon.html">MOON</a>
+              <span
+                class="absolute left-0 bottom-0 top-8 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+              ></span>
+            </li>
+            <li class="relative group pb-2">
+              <a href="destination-mars.html">MARS</a>
+              <hr class="absolute mt-2 w-full h-[3px] bg-white border-0" />
+            </li>
+            <li class="relative group pb-2">
+              <a href="destination-europa.html">EUROPA</a>
+              <span
+                class="absolute left-0 bottom-0 top-8 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+              ></span>
+            </li>
+            <li class="relative group pb-2">
+              <a href="destination-titan.html">TITAN</a>
+              <span
+                class="absolute left-0 bottom-0 top-8 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+              ></span>
+            </li>
+          </ul>
+        </nav>
+
+        <div
+          id="Header_AND_Texxt"
+          class="flex flex-col items-center xl:items-start text-center xl:text-left mt-5 gap-4 md:mb-10 xl:ml-44 xl:gap-10"
+        >
+          <h2 class="text-4xl md:text-7xl">MARS</h2>
+          <p
+            class="text-center w-[80%] font-light text-sm md:w-[45%] xl:text-left xl:w-[40%]"
+          >
+            Don’t forget to pack your hiking boots. You’ll need them to tackle
+            Olympus Mons, the tallest planetary mountain in our solar system.
+            It’s two and a half times the size of Everest!
+          </p>
+          <hr class="h-[1px] w-[80%] bg-gray-600 border-0 md:w-[50%]" />
+          <div class="flex flex-col xl:flex-row gap-10 mt-6 xl:items-start">
+            <div class="text-center xl:text-left">
+              <h3 class="text-sm font-light">AVG. DISTANCE</h3>
+              <p class="text-3xl">225 MIL. km</p>
+            </div>
+
+            <div class="text-center xl:text-left">
+              <h4 class="text-sm font-light">EST. TRAVEL TIME</h4>
+              <p class="text-3xl">9 months</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

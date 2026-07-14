@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Space tourism website</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="bg-[url('./assets/technology/background-technology-mobile.jpg')] bg-cover bg-center bg-no-repeat min-h-screen md:bg-[url('./assets/technology/background-technology-mobile.jpg')] xl:bg-[url('./assets/technology/background-technology-mobile.jpg')] xl:pt-10"
+  >
+    <!-- HEADER SECTION -->
+    <header
+      class="flex p-10 justify-between items-center md:items-start md:p-0"
+    >
+      <div id="LOGO" class="md:m-8 xl:ml-20">
+        <a href="index.html">
+          <img src="assets/shared/logo.svg" alt="img" />
+        </a>
+      </div>
+
+      <div id="BURGER_MENU_ICON" class="md:hidden">
+        <img
+          class="cursor-pointer"
+          src="assets/shared/icon-hamburger.svg"
+          alt="img"
+        />
+      </div>
+
+      <!-- BURGER MENU -->
+
+      <div
+        id="HamBurger_Menu"
+        class="fixed top-0 right-0 h-full w-60 bg-blue-950/50 backdrop-blur-md text-white p-20 pl-5 transform translate-x-full opacity-0 transition-all duration-300 z-10"
+      >
+        <img
+          id="Close_Icon"
+          class="cursor-pointer absolute top-12 left-40"
+          src="assets/shared/icon-close.svg"
+          alt="img"
+        />
+        <ul class="">
+          <li class="py-5 group pr-2 flex flex-row items-center">
+            <a href="index.html"><span>00</span> HOME</a>
+          </li>
+          <li class="py-5">
+            <a href="destination-moon.html"><span>01</span> DESTINATION</a>
+          </li>
+          <li class="py-5">
+            <a href="crew-commander.html"><span>02</span> CREW</a>
+          </li>
+          <li class="py-5">
+            <a href="technology-capsule.html"><span>03</span> TECHNOLOGY</a>
+            <div
+              class="absolute w-1 h-5 bg-white border-0 right-0 top-[18.5rem]"
+            ></div>
+          </li>
+        </ul>
+      </div>
+
+      <hr
+        class="hidden xl:block w-[30%] ml-[13%] absolute h-[1px] bg-gray-300 border-0 mt-14"
+      />
+
+      <nav class="hidden md:block xl:w-[60%]">
+        <ul
+          class="flex flex-row items-center gap-20 text-white bg-gray-800 p-8 xl:bg-gray-800-800/50 xl:gap-24 xl:pl-60"
+        >
+          <li class="relative group pb-2">
+            <a class="flex flex-row gap-2" href="index.html"
+              ><span class="hidden xl:block font-bold">00</span> HOME</a
+            >
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+          <li class="relative group pb-2">
+            <a href="destination-moon.html"
+              ><span class="font-bold">01</span> DESTINATION</a
+            >
+          </li>
+          <li class="relative group pb-2">
+            <a href="crew-commander.html"
+              ><span class="font-bold">02</span> CREW</a
+            >
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+          <li class="relative group pb-2">
+            <a href="technology-capsule.html"
+              ><span class="font-bold">03</span> TECHNOLOGY</a
+            >
+            <hr class="absolute mt-7 w-full h-[3px] bg-white border-0" />
+            <span
+              class="absolute left-0 bottom-0 top-14 w-0 h-[3px] bg-white transition-all group-hover:w-full"
+            ></span>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN SECTION -->
+
+    <section id="main_section">
+      <h1
+        class="text-white flex gap-5 justify-center md:-ml-[30rem] xl:-ml-[60rem] xl:text-2xl xl:mt-10"
+      >
+        <span class="text-gray-600">03 </span> SPACE LAUNCH 101
+      </h1>
+      <section class="xl:flex xl:flex-row-reverse">
+        <div id="image" class="flex justify-end">
+          <img
+            class="h-60 w-full mt-10 md:hidden xl:block xl:w-[140rem] xl:h-[30rem] xl:mt-20"
+            src="assets/technology/image-space-capsule-portrait.jpg"
+            alt="img"
+          />
+
+          <img
+            class="hidden md:block w-[100%] h-60 mt-10 object-cover xl:hidden"
+            src="assets/technology/image-space-capsule-landscape.jpg"
+            alt="img"
+          />
+        </div>
+        <div class="xl:flex xl:items-center xl:gap-24 xl:ml-60">
+          <!-- three buttons -->
+          <div
+            id="Three_Btns"
+            class="flex justify-center gap-5 mt-5 xl:flex-col"
+          >
+            <a
+              href="technology-capsule.html"
+              class="w-14 h-14 flex items-center justify-center text-white border-2 rounded-full xl:w-20 xl:h-20 xl:text-2xl hover:border-gray-700 hover:text-gray-700"
+            >
+              1
+            </a>
+
+            <a
+              href="technology-spaceport.html"
+              class="w-14 h-14 flex items-center justify-center text-white border-2 rounded-full xl:w-20 xl:h-20 xl:text-2xl hover:border-gray-700 hover:text-gray-700"
+            >
+              2
+            </a>
+
+            <a
+              href="technology-vehicle.html"
+              class="w-14 h-14 flex items-center justify-center bg-white text-black rounded-full xl:w-20 xl:h-20 xl:text-2xl"
+            >
+              3
+            </a>
+          </div>
+
+          <div
+            id="TEXT"
+            class="text-white flex flex-col justify-center items-center gap-5 mt-5 xl:justify-start xl:items-start"
+          >
+            <h3 class="text-gray-500 md:text-3xl xl:text-4xl">
+              THE TERMINOLOGY…
+            </h3>
+            <h2 class="text-2xl md:text-4xl xl:text-5xl">SPACE CAPSULE</h2>
+            <p
+              class="text-center p-5 text-sm font-extralight md:w-[80%] xl:w-[90%] xl:text-sm xl:text-start"
+            >
+              A space capsule is an often-crewed spacecraft that uses a
+              blunt-body reentry capsule to reenter the Earth's atmosphere
+              without wings. Our capsule is where you'll spend your time during
+              the flight. It includes a space gym, cinema, and plenty of other
+              activities to keep you entertained.
+            </p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
